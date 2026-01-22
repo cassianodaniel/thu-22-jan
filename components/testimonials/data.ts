@@ -1,0 +1,58 @@
+import { Testimonial } from './types';
+
+export const testimonials: Testimonial[] = [
+  {
+    id: '1',
+    rating: 5,
+    text: '"Kosmo allows me to provide 24/7 support with no waiting times. Additionally, the online booking process is even more frictionless, leading to a significant increase in direct bookings."',
+    name: 'Zeno Govoni',
+    title: 'Hotel Manager, Hotel Annunziata',
+    profileUrl: 'https://www.hotelannunziata.it/',
+    avatarUrl: 'https://randomuser.me/api/portraits/men/32.jpg',
+  },
+  {
+    id: '2',
+    rating: 5,
+    text: '"Kosmo\'s efficiency and versatility have elevated our customer service, providing quick responses 24/7 and freeing up our staff. The integration is very smooth, we couldn\'t do without it anymore!"',
+    name: 'Gianluca Rimondi',
+    title: 'Hotel Manager, Grand Hotel des Alpes',
+    profileUrl: 'https://www.grandhoteldesalpes.it/',
+    avatarUrl: 'https://randomuser.me/api/portraits/men/45.jpg',
+  },
+  {
+    id: '3',
+    rating: 5,
+    text: '"Great solution for interacting with potential guests 24/7. Easy to manage in terms of training. I appreciate Daniele\'s professional support. Highly recommended!!!"',
+    name: 'Laura Favarin',
+    title: 'Direttrice, Locanda degli Artisti',
+    profileUrl: 'https://www.locandadegliartisti.com/',
+    avatarUrl: 'https://randomuser.me/api/portraits/women/44.jpg',
+  },
+  {
+    id: '4',
+    rating: 5,
+    text: '"AI Kosmo improved our guests\' pre-stay experience, with clients always finding instant answers to their needs!"',
+    name: 'Marco Zani',
+    title: 'Owner, Hotel Rovereto',
+    profileUrl: 'https://www.hotel-rovereto.it/',
+    avatarUrl: 'https://randomuser.me/api/portraits/men/22.jpg',
+  },
+  {
+    id: '5',
+    rating: 5,
+    text: '"AI Kosmo\'s Intelligent Chatbot is my preferred staff member because he does exactly what I tell him. He is amazing!"',
+    name: 'Paola Brunelli',
+    title: 'Director, Luxor Hotel',
+    profileUrl: 'https://www.luxorhotel.it/',
+    avatarUrl: 'https://randomuser.me/api/portraits/women/68.jpg',
+  },
+  {
+    id: '6',
+    rating: 5,
+    text: '"Our Roody provides immediate responses to guests and guides them through booking their next stay. A reliable and sporty partner that integrates seamlessly!"',
+    name: 'Vincenzo Dimarco',
+    title: 'Marketing Specialist, Du Lac et Du Parc',
+    profileUrl: 'https://www.dulacetduparc.com/',
+    avatarUrl: 'https://randomuser.me/api/portraits/men/52.jpg',
+  },
+];
